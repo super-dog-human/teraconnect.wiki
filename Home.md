@@ -12,7 +12,7 @@
 - DELETE /user 🔐
   - ユーザー削除（自身）
 
-## 授業　（作成時）
+## 授業（作成時）
 - GET /categories
   - カテゴリの取得
 - GET /graphics 🔐
