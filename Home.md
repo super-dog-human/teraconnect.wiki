@@ -23,7 +23,7 @@
   - アバターの取得
 - POST /avatars 🔐
   - アバターの新規作成
-- POST /lessons
+- POST /lessons 🔐
   - 授業の新規作成
 
 ## 授業（編集時）
