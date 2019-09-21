@@ -8,7 +8,7 @@
 - POST /user 🔐
   - ユーザー新規作成
 - PATCH /user 🔐
-  - ユーザー編集
+  - ユーザー編集（自身）
 - DELETE /user 🔐
   - ユーザー削除（自身）
 
