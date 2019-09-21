@@ -12,7 +12,7 @@
 - DELETE /user 🔐
   - ユーザー削除（自身）
 
-## 授業（作成時）
+## 授業作成
 - GET /categories
   - カテゴリの取得
 - GET /graphics 🔐
@@ -26,7 +26,7 @@
 - POST /lessons 🔐
   - 授業の新規作成
 
-## 授業（編集時）
+## 授業編集
 - ?
   - 授業の取得
 - GET /lessons/:id/raw_voice_texts 🔐
@@ -38,7 +38,7 @@
 - DELETE /lessons/:id 🔐
   - 授業の削除
 
-## 授業の再生
+## 授業再生
 - GET /lessons
   - 授業の検索
 - GET /lessons/:id
