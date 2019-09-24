@@ -27,7 +27,7 @@
   - 授業の新規作成
 
 ## 授業編集
-- ?
+- GET /lessons/:id?for_authoring=true
   - 授業の取得
 - GET /lessons/:id/raw_voice_texts 🔐
   - 文字起こしの取得
