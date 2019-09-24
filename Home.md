@@ -5,11 +5,11 @@
   - ユーザー取得
 - GET /users/me 🔐
   - ユーザー取得（自身）
-- POST /user 🔐
+- POST /users 🔐
   - ユーザー新規作成
-- PATCH /user 🔐
+- PATCH /users 🔐
   - ユーザー編集（自身）
-- DELETE /user 🔐
+- DELETE /users 🔐
   - ユーザー削除（自身）
 
 ## 授業作成
@@ -29,14 +29,22 @@
 ## 授業編集
 - GET /lessons/:id?for_authoring=true 🔐
   - 授業の取得
-- GET /lessons/:id/raw_voice_texts 🔐
-  - 文字起こしの取得
-- ?
+- POST /lessons/ 🔐
+  - 授業の作成
+- PATCH /lessons/:id 🔐
   - 授業の更新
-- PUT /lessons/:id/packs 🔐
-  - 授業の公開
 - DELETE /lessons/:id 🔐
   - 授業の削除
+- GET /lesson/:id/materials
+  - 授業素材の取得
+- POST /lesson/:id/materials
+  - 授業素材の作成
+- PUT /lesson/:id/materials
+  - 授業素材の更新
+- GET /lessons/:id/raw_voice_texts 🔐
+  - 文字起こしの取得
+- PUT /lessons/:id/packs 🔐
+  - 授業の公開
 
 ## 授業再生
 - GET /lessons
