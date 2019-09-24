@@ -35,11 +35,11 @@
   - 授業の更新
 - DELETE /lessons/:id 🔐
   - 授業の削除
-- GET /lesson/:id/materials
+- GET /lessons/:id/materials 🔐
   - 授業素材の取得
-- POST /lesson/:id/materials
+- POST /lessons/:id/materials 🔐
   - 授業素材の作成
-- PUT /lesson/:id/materials
+- PUT /lessons/:id/materials 🔐
   - 授業素材の更新
 - GET /lessons/:id/raw_voice_texts 🔐
   - 文字起こしの取得
