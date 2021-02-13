@@ -18,19 +18,19 @@
 - GET /categories?subjectID=12345678
   - 教科ごとの単元の取得
 - GET /background_images
-  - 背景画像とファイルGET用のURLをレスポンス
+  - 背景画像とファイルGET用のURL
 - GET /background_musics
-  - BGMとファイルGET用のURLをレスポンス
+  - BGMとファイルGET用のURL
 - GET /graphics
-  - 画像エントリとファイルGET用の署名URLをレスポンス
+  - 画像エントリとファイルGET用の署名URL
 - POST /graphics 🔐
-  - 画像エントリを作成し、ファイルPUT用の署名URLをレスポンス
+  - 画像エントリを作成し、ファイルPUT用の署名URL
 - GET /voices
-  - 声エントリとファイルGET用の署名URLをレスポンス
+  - 声エントリとファイルGET用の署名URL
 - POST /voices 🔐
-  - 声エントリを作成し、ファイルPUT用の署名URLをレスポンス
+  - 声エントリを作成し、ファイルPUT用の署名URL
 - GET /avatars 🔐
-  - アバターとファイルGET用の署名URLをレスポンス
+  - アバターとファイルGET用の署名URL
 - POST /avatars 🔐
   - アバターの新規作成
 - POST /lessons 🔐
