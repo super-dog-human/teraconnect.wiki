@@ -13,14 +13,24 @@
   - ユーザー削除（自身）
 
 ## 授業作成
-- GET /categories
-  - カテゴリの取得
-- GET /graphics 🔐
-  - 画像GET用の署名URL取得
+- GET /subjects
+  - 教科の取得
+- GET /categories?subjectID=12345678
+  - 教科ごとの単元の取得
+- GET /background_images
+  - 背景画像とファイルGET用のURLをレスポンス
+- GET /background_musics
+  - BGMとファイルGET用のURLをレスポンス
+- GET /graphics
+  - 画像エントリとファイルGET用の署名URLをレスポンス
 - POST /graphics 🔐
-  - 画像PUT用の署名URL取得
+  - 画像エントリを作成し、ファイルPUT用の署名URLをレスポンス
+- GET /voices
+  - 声エントリとファイルGET用の署名URLをレスポンス
+- POST /voices 🔐
+  - 声エントリを作成し、ファイルPUT用の署名URLをレスポンス
 - GET /avatars 🔐
-  - アバターの取得
+  - アバターとファイルGET用の署名URLをレスポンス
 - POST /avatars 🔐
   - アバターの新規作成
 - POST /lessons 🔐
@@ -31,7 +41,7 @@
   - 授業の取得
 - POST /lessons/ 🔐
   - 授業の作成
-- PATCH /lessons/:id 🔐
+- PUT /lessons/:id 🔐
   - 授業の更新
 - DELETE /lessons/:id 🔐
   - 授業の削除
@@ -39,11 +49,7 @@
   - 授業素材の取得
 - POST /lessons/:id/materials 🔐
   - 授業素材の作成
-- PUT /lessons/:id/materials 🔐
-  - 授業素材の更新
-- GET /lessons/:id/raw_voice_texts 🔐
-  - 文字起こしの取得
-- PUT /lessons/:id/packs 🔐
+- POST /lessons/:id/packs 🔐
   - 授業の公開
 
 ## 授業再生
